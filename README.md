@@ -4,6 +4,8 @@ Provisioned from [`Qode-Fleet-Control/fleet-template-v1`](https://github.com/Qod
 lifecycle contract (`bin/`, `fleet.conf`, deploy workflows) with a
 React starter laid on top.
 
+**UI:** screens are built from the bundled design kit; read [`DESIGN.md`](DESIGN.md) first.
+
 ## Origin
 
     npx create-vite@latest react --template react-ts
